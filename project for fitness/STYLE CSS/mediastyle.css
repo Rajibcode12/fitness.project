@@ -1,0 +1,185 @@
+@media screen and (max-width:550px) {
+
+
+  /* this is for nav bar for small device */
+
+  .nav-container {
+    display: none;
+  }
+
+  .login-bar {
+    display: none;
+  }
+
+  /* this is for social bar container  */
+
+  .welcome-banner {
+    position: relative;
+    max-width: 80%;
+    margin-inline: auto;
+    height: 80dvh;
+  }
+
+  .socialbar-container {
+    position: relative;
+    /* background-color: red; */
+    left: 0;
+    top: 0%;
+    transform: translateY(0);
+
+  }
+
+  .socialbar {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    height: auto;
+    gap: var(--spacing-lg);
+    margin: var(--spacing-lg) 0;
+  }
+
+  .sign-post {
+    display: none;
+  }
+
+  .hero-banner {
+    position: relative;
+    width: 100%;
+    height: auto;
+    gap: var(--spacing-lg);
+    /* background-color: red; */
+
+  }
+
+
+  .hero-banner-main>h1 {
+    padding: 0;
+  }
+
+  .hero-banner-main {
+    position: relative;
+    width: 100%;
+    height: auto;
+
+  }
+
+
+
+  /* this is for BOUT FITNESS IN MAIN FITNESS PROJECT THISRD SECTION TO BE DISPLAY NONE  */
+
+  .second-section {
+    width: 100%;
+    height: 300px;
+
+
+  }
+
+  .context-container {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: space-around;
+
+  }
+
+  .second-section-image-container {
+    display: none;
+  }
+
+
+  /* this media iis for section  sucess full mind fourth section */
+
+
+  .forth-section-image-container {
+    display: none;
+  }
+
+
+  .my-plan-one {
+    width: 100%;
+  }
+
+
+  /* section seven make display flex and flex direction column */
+
+  .seven-section {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-lg);
+
+  }
+
+
+  /* this is just for branch servivce */
+
+  .service-header>button {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    top: 140%;
+  }
+
+  .service-main>p {
+    margin-top: var(--spacing-lg);
+  }
+
+
+  /* this is for thhe testimoneal p tag padding for smaller divice */
+
+  .testimonial-content {
+
+    padding: var(--spacing-lg);
+
+  }
+
+  /* this is for css of meet the team and its sub section */
+
+  /* that is in its css style sheet */
+
+
+
+
+
+  /* this is for the season individual group coach and workshop for small device */
+
+  .season-container {
+    grid-template-columns: 1fr;
+
+  }
+
+  .top-right {
+    display: none;
+  }
+
+  .top-left {
+
+    grid-column: 1 / -1;
+    /* spans full width */
+
+  }
+
+
+
+}
+
+
+
+
+
+
+/* this is for toggle btm  */
+
+@media screen and (min-width:550px) {
+
+  .toggle-container {
+    display: none;
+  }
+
+
+}

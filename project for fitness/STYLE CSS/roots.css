@@ -1,0 +1,498 @@
+/* roots.css — foundational styles and variables */
+
+:root {
+  --font-family: 'Segoe UI', sans-serif;
+  /* for paragraph */
+  --font-size-base: 0.8rem;
+  --font-size-base1: 0.6rem;
+
+  --font-size-h1: 3rem;
+  --font-size-h11: 2rem;
+
+  --font-size-h2: 1.8rem;
+  --font-size-h22: 1.5rem;
+
+  --font-size-h3: 1.5rem;
+  --font-size-h33: 1.2rem;
+
+  --font-size-h4: 1.2rem;
+  --font-size-h44: 1rem;
+
+  --font-size-h5: 1rem;
+  --font-size-h55: 0.8rem;
+
+
+
+
+
+  --color-bg: #f9f9f9;
+  --color-bg1: #333;
+  --color-accent: #d49f00;
+
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-Xlg: 100px;
+}
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-color: var(--color-bg1);
+  color: var(--color-text);
+  font-family: var(--font-family);
+
+  overflow-x: hidden;
+
+
+}
+
+/* this is for styling scroll bar on right side */
+
+::-webkit-scrollbar {
+  width: 0;
+}
+
+
+/* Form layout */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); */
+}
+
+label {
+  display: block;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: var(--spacing-sm);
+  border: 1px solid var(--color-bg);
+  border-radius: var(--radius);
+  background-color: var(--color-bg1);
+  color: var(--color-bg);
+
+}
+
+button {
+  background-color: var(--color-accent);
+  color: #000000;
+  border: none;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button a {
+  text-decoration: none;
+  color: #000000;
+}
+
+button:hover {
+  background-color: #fff;
+}
+
+/* below this point is my root costum css */
+/* h1 is for main hero title */
+h1 {
+  font-size: clamp(var(--font-size-h11), 8vw, var(--font-size-h1));
+  font-weight: 800;
+  color: var(--color-bg);
+}
+
+/* h2 is for all all sub heading */
+h2 {
+  font-size: clamp(var(--font-size-h22), 8vw, var(--font-size-h2));
+  font-weight: 800;
+}
+
+/* h3 is for sub sub heading  */
+h3 {
+  font-size: clamp(var(--font-size-h33), 8vw, var(--font-size-h3));
+  font-weight: 800;
+}
+
+/* h4 is for footer banner and any title inside div with pic */
+h4 {
+  font-size: clamp(var(--font-size-h44), 7vw, var(--font-size-h4));
+  font-weight: 800;
+}
+
+/* this is for nav bar and contact menu list */
+
+h5 {
+  font-size: clamp(var(--font-size-h55), 6vw, var(--font-size-h5));
+}
+
+
+p {
+  font-size: clamp(var(--font-size-base1), 2vw, var(--font-size-base));
+
+}
+
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+
+}
+
+
+
+/* sixth section/ contact section costum design */
+
+
+/* this is costum css for header only  */
+
+
+.header {
+  position: relative;
+  padding: var(--spacing-sm);
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  /* temp background */
+
+
+  color: var(--color-bg);
+}
+
+.header>a {
+  text-decoration: none;
+  color: var(--color-bg);
+}
+
+.nav-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  list-style: none;
+  /* transform: translateX(40%); */
+}
+
+.nav-content {
+  padding: var(--spacing-sm);
+}
+
+.nav-item {
+  font-size: clamp(var(--font-size-base1), 1vw, var(--font-size-base));
+  text-transform: uppercase;
+  color: var(--color-bg);
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.nav-item:hover {
+  color: var(--color-accent);
+}
+
+
+.login-bar {
+  position: relative;
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.log-in-svg {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.log {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.log a {
+  position: relative;
+  text-decoration: none;
+  color: #d49f00;
+  font-size: clamp(var(--font-size-base1), 1vw, var(--font-size-base));
+  transition: all 0.2s;
+}
+
+.log a:hover {
+  opacity: 0.8;
+}
+
+
+
+/* this is for footer section / seven section costum css */
+
+.seven-section {
+  width: 100%;
+  height: 300px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  width: 100%;
+  background-color: #000000;
+  color: #fff;
+  z-index: 100;
+}
+
+
+
+
+.contact-content {
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.contact-content>a {
+  text-decoration: none;
+  color: var(--color-bg);
+}
+
+.banner h4 span {
+  position: relative;
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+
+  background-color: var(--color-accent);
+  transform: rotate(45deg) translateY(-8px);
+  box-shadow: 5px 5px 0px #ffffff;
+}
+
+.svg-icon-social {
+  position: relative;
+  width: 100%;
+  height: 15%;
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+svg:hover {
+  stroke: var(--color-accent);
+}
+
+.svg-icon-social a {
+  text-decoration: none;
+}
+
+.email-contact .address {
+  text-decoration: none;
+  color: #fff;
+  font-size: clamp(var(--font-size-base1), 2vw, var(--font-size-base));
+}
+
+
+
+.contact-content .menu-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  list-style: none;
+  transform: translateY(-5px);
+}
+
+.menu-content .menu-item a {
+  text-decoration: none;
+  color: var(--color-bg);
+  text-transform: capitalize;
+  font-size: clamp(var(--font-size-base1), 2vw, var(--font-size-base));
+}
+
+
+
+
+
+/* this below css is for sub branch online programe one two and three */
+
+.container {
+  position: relative;
+  background-color: var(--color-bg1);
+  width: 100%;
+  height: 100%;
+}
+
+.onlineprog-main {
+  position: inherit;
+  padding-top: var(--spacing-Xlg);
+  margin-inline: auto;
+  width: 90%;
+  height: 100%;
+
+  color: var(--color-bg);
+}
+
+.onlineprog1-container {
+  position: relative;
+  max-width: 700px;
+  height: 100%;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-lg);
+  text-align: center;
+}
+
+.onlineprog1-content {
+  position: inherit;
+  width: 100%;
+  height: 200px;
+  background-color: rgb(107, 57, 57);
+  display: flex;
+}
+
+.img-container {
+  position: relative;
+  width: 50%;
+  background-image: url(/gallery/4R6A3961.JPG);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.onlineprog1-header {
+  position: relative;
+  width: 50%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+
+}
+
+.onlineprog1-about {
+  position: inherit;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+
+}
+
+.onlineprog1-share {
+  position: inherit;
+  width: 100%;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+
+}
+
+.social-bar {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-Xlg);
+}
+
+.social-bar a {
+  text-decoration: none;
+}
+
+.join-btn {
+  display: inline;
+}
+
+
+/* this is for small device nav container */
+.nav-small-container {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%);
+  background-color: var(--color-bg1);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  z-index: 51;
+
+}
+
+.nav-container-small {
+  position: relative;
+  height: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: var(--spacing-sm);
+  list-style: none;
+}
+
+.log-in-svg>svg {
+  pointer-events: none;
+}
+
+
+.login-bar-small {
+  position: relative;
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.log-small>a {
+  text-decoration: none;
+  color: var(--color-accent);
+}
+
+/* this is for toggle event to toggle nav bar for small device */
+
+.toggle-container {
+  position: absolute;
+  top: 0%;
+  right: 0;
+  z-index: 100;
+  width: 30px;
+  height: 24px;
+  /* background-color: red; */
+  margin: 20px var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+.toggle-span {
+  position: relative;
+  width: 100%;
+  height: 5px;
+  background-color: var(--color-accent);
+  border-radius: 8px;
+  box-shadow: 0 0 5px black;
+}

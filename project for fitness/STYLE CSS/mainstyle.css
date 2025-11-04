@@ -1,0 +1,508 @@
+.main-container {
+  position: relative;
+  background-color: var(--color-bg1);
+}
+
+
+.first-content {
+  position: relative;
+  min-height: 450px;
+
+}
+
+.first-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at center, white 0%, black 100%),
+    url(/gallery/4R6A3961.JPG);
+  background-blend-mode: darken;
+  background-size: cover;
+  background-position: center;
+  filter: blur(10px);
+  z-index: 0;
+
+}
+
+/* this is temprory  */
+
+.welcome-banner {
+  position: relative;
+  max-width: 80%;
+  margin-inline: auto;
+  height: 110dvh;
+
+}
+
+.socialbar-container {
+  position: fixed;
+  left: 6%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 90%;
+  margin-inline: auto;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+
+  color: var(--color-bg);
+  z-index: 50;
+
+}
+
+
+.socialbar {
+  position: relative;
+  width: auto;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-lg);
+
+}
+
+
+
+.sign-post {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(15px);
+
+}
+
+.sign-post>p {
+  rotate: 90deg;
+  letter-spacing: 0.2rem;
+  font-weight: 700;
+}
+
+.sign-post>svg {
+  rotate: 90deg;
+  margin-top: var(--spacing-Xlg);
+  pointer-events: none;
+
+}
+
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.hero-banner-main {
+  position: relative;
+  width: 100%;
+  height: 90dvh;
+
+}
+
+.hero-banner-main>h1 {
+  font-size: clamp(2rem, 8vw, 5rem);
+  padding-top: var(--spacing-sm);
+}
+
+.hero-banner-main>p {
+  font-size: clamp(var(--font-size-h33), 8vw, var(--font-size-h3));
+  font-style: italic;
+  color: var(--color-accent);
+
+}
+
+.hero-btn-container {
+  position: relative;
+  width: 160px;
+  height: auto;
+  background-color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-btn-container>svg {
+  margin-right: var(--spacing-sm);
+  pointer-events: none;
+}
+
+
+/* below is for about section */
+
+.second-section {
+
+  position: relative;
+  width: 100%;
+  margin-inline: auto;
+  height: 600px;
+  display: flex;
+  background-color: rgb(101, 59, 59);
+}
+
+.context-container {
+  position: relative;
+  padding: var(--spacing-sm);
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  color: var(--color-bg);
+}
+
+.hr {
+
+  position: relative;
+  width: 100%;
+  height: 6px;
+  border: solid grey;
+  border-width: 0 0 2px 0;
+  background-color: transparent;
+}
+
+.hr::after {
+  display: block;
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 200px;
+  height: 6px;
+  background-color: grey;
+}
+
+
+
+.second-section-image-container {
+  position: relative;
+  width: 50%;
+}
+
+.second-section-image-container::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-image: url(/gallery/4R6A3961.JPG);
+  background-size: cover;
+  background-position: right;
+  background-attachment: fixed;
+
+}
+
+/* third section below is for meet the team section */
+
+.third-section {
+  position: relative;
+  width: 100%;
+  height: auto;
+  /* overflow: hidden; */
+}
+
+.third-section>h2 {
+  color: var(--color-bg);
+  margin: var(--spacing-Xlg) 0 var(--spacing-lg) var(--spacing-sm);
+}
+
+
+
+.coaches {
+  position: relative;
+  width: 100%;
+  height: auto;
+  margin-top: var(--spacing-lg);
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: var(--spacing-lg);
+  overflow: hidden;
+}
+
+.coach-one {
+  position: inherit;
+  width: 40%;
+  min-width: 300px;
+  height: auto;
+}
+
+.coach-one-img {
+  position: relative;
+  width: auto;
+  height: 400px;
+
+}
+
+.coach-one-details {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  padding: 0 var(--spacing-lg) 0 var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+
+}
+
+.coach-btn-container {
+  position: relative;
+  width: 160px;
+  height: auto;
+  background-color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.coach-btn-container>svg {
+  margin-right: var(--spacing-sm);
+  pointer-events: none;
+}
+
+
+/* this is section plan */
+.forth-section {
+  position: inherit;
+  width: auto;
+  height: 600px;
+  display: flex;
+  margin: var(--spacing-Xlg) 0 var(--spacing-Xlg) 0;
+}
+
+.forth-section-image-container {
+  position: relative;
+  width: 50%;
+  height: 100%;
+
+}
+
+.forth-section-image-container::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-image: url(/gallery/4R6A3961.JPG);
+  background-size: cover;
+  background-position: right;
+  background-attachment: fixed;
+
+}
+
+.my-plan-one {
+  background-color: rgb(101, 59, 59);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+
+  width: 50%;
+  height: 100%;
+
+}
+
+.plan-content {
+  width: 100%;
+  height: 30%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.plan-one-beneficiaries {
+  max-width: 450px;
+  height: 50%;
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+  list-style: none;
+}
+
+.svg-plan-benefit {
+  position: relative;
+  transform: translateY(3px);
+  margin-right: var(--spacing-sm);
+}
+
+/* this is for fifth section */
+
+.fifth-section {
+  background-color: rgb(101, 59, 59);
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+
+  color: var(--color-bg);
+}
+
+.service-top {
+  position: relative;
+
+  width: 100%;
+  height: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: var(--spacing-lg) var(--spacing-sm);
+}
+
+
+.hr-absolute {
+  position: absolute;
+  bottom: 0;
+
+}
+
+.service-container {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+  overflow: hidden;
+  padding-bottom: var(--spacing-lg);
+
+}
+
+.service-container>a {
+  text-decoration: none;
+  color: var(--color-bg);
+}
+
+.service-content {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  overflow: hidden;
+  transition: all 0.5s;
+}
+
+.service-content:hover {
+  box-shadow: 0 0 5px black;
+}
+
+
+.service-content img {
+  transition: all 0.5s;
+}
+
+.service-content:hover img {
+  scale: 1.2;
+}
+
+.service-content:before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.service-content>h4 {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  z-index: 2;
+  text-align: center;
+}
+
+
+
+
+
+
+/* this is for sixth section */
+.sixth-section {
+  width: 100%;
+  height: 600px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+}
+
+
+.sixth-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at center, white 0%, black 100%),
+    url(/gallery/4R6A3961.JPG);
+  background-blend-mode: darken;
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(1);
+  z-index: 0;
+}
+
+.testimonial-container {
+
+  width: 100%;
+  display: flex;
+
+  animation: scroll 30s linear infinite;
+
+}
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-400%);
+  }
+}
+
+
+.testimonial-content {
+  position: relative;
+  background-color: var(--color-accent);
+  border: solid black;
+  border-width: 0 2px;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 200px;
+  padding: var(--spacing-lg);
+  color: var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.testimonial-content>h4 {
+  color: black;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: black;
+}
+
+
+
+
+
+/* need a java script for this to scan through */

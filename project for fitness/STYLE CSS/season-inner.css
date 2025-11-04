@@ -1,0 +1,100 @@
+/* this css is for all 4 sub section for season  */
+
+.season-container {
+  position: relative;
+  width: 90%;
+  height: 100%;
+  margin-inline: auto;
+
+  display: grid;
+  grid-template: auto auto / 1fr 1fr;
+
+
+
+
+
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg) 0;
+}
+
+.season-content {
+  position: inherit;
+
+}
+
+.season-container> :nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.top-left {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--spacing-lg);
+}
+
+.top-right {
+  width: 100%;
+  max-height: 300px;
+
+
+}
+
+.season-inner-img-container {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template: auto auto / 1fr 1fr;
+  gap: var(--spacing-sm);
+  border-radius: 50%;
+  overflow: hidden;
+
+}
+
+
+.season-inner-img-container> :nth-child(3) {
+  grid-row: 1 / 3;
+  grid-column: 2;
+  height: 100%;
+
+
+
+}
+
+
+.season-img-content {
+  position: inherit;
+  width: 100%;
+  height: 150px;
+  background-image: url(/gallery/4R6A3961.JPG);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.bottom {
+  padding-top: var(--spacing-lg);
+  display: flex;
+  justify-content: space-around;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.season-inner-content {
+  background-color: var(--color-bg);
+  box-shadow: 1px 1px 4px var(--color-bg);
+  max-width: 200px;
+  /* width: 100%; */
+  height: 150px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-sm);
+}
